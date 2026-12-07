@@ -17,7 +17,7 @@ Right now I’m learning how ethical hackers use **Burp Suite** and **OWASP ZAP*
 | Project | What it does |
 | :--- | :--- |
 | **[ShadowShield](https://github.com/khushi2180/ShadowShield)** | Inspects prompts locally before they reach supported AI sites in Chrome or the ShadowShield composer in VS Code. I built the Rust inspection core, agent, and Chrome native host, and maintained the [v2.0.0 release](https://github.com/khushi2180/ShadowShield/releases/tag/v2.0.0). |
-| **CyberPulse** | Turns threat reports into indicators of compromise and surfaces them in a dashboard for analysis. |
+| **[CyberPulse](https://github.com/Krish-Him/CyberPulse)** | Turns threat reports into indicators of compromise and surfaces them in a dashboard for analysis. |
 | **[VulnScan](https://github.com/keshavgoyal21/Minor-project-1/tree/main/vulnscan)** | Connects discovered software with known vulnerabilities and severity scores. |
 | **[Network DDoS Analysis Lab](https://github.com/Krish-Him/network-ddos-analysis-lab)** | A defensive lab for studying denial-of-service traffic patterns in packet captures. |
 
