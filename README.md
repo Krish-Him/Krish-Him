@@ -49,12 +49,6 @@ Right now I’m learning how ethical hackers use **Burp Suite** and **OWASP ZAP*
   </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Krish-Him#contribution-activity">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Krish-Him&amp;bg_color=10232e&amp;color=cbe1e6&amp;line=64e6bc&amp;point=e9faf7&amp;area=true&amp;hide_border=true&amp;radius=16" alt="Recent public GitHub contribution activity for Krish-Him" width="936" />
-  </a>
-</p>
-
 <h2 align="center">⌘ Commit Activity</h2>
 
 <picture>
