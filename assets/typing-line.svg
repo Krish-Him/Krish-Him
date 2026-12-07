@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="58" viewBox="0 0 660 58" role="img" aria-labelledby="title">
+  <title id="title">Build security tools. Learn how attacks work.</title>
+  <style>
+    .line { fill:#146457; font:600 20px ui-monospace,"SFMono-Regular",Consolas,monospace; }
+    @media (prefers-color-scheme:dark) { .line { fill:#86ebd0; } }
+    @media (prefers-reduced-motion:no-preference) {
+      .typing { animation: reveal 2.25s steps(46,end) .25s both; }
+    }
+    @keyframes reveal { from { width:0px; } to { width:570px; } }
+  </style>
+  <defs><clipPath id="clip"><rect class="typing" x="53" y="8" width="570" height="42"/></clipPath></defs>
+  <text x="38" y="35" class="line" text-anchor="end" aria-hidden="true">&gt;</text>
+  <text x="53" y="35" class="line" clip-path="url(#clip)">Build security tools. Learn how attacks work.</text>
+</svg>
