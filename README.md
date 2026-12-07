@@ -55,6 +55,13 @@ Right now I’m learning how ethical hackers use **Burp Suite** and **OWASP ZAP*
   </a>
 </p>
 
+<h2 align="center">⌘ Commit Activity</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Krish-Him/Krish-Him/output/pacman-contribution-graph-dark.svg">
+  <img alt="Animated Pac-Man contribution graph for Krish" src="https://raw.githubusercontent.com/Krish-Him/Krish-Him/output/pacman-contribution-graph.svg" width="936">
+</picture>
+
 <h2 align="center">Philosophy</h2>
 
 <p align="center"><em>Build it. Test what breaks. Make the fix easy to verify.</em></p>
