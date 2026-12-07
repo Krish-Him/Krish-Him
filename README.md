@@ -1,4 +1,4 @@
-# Krish Behl
+# Krish
 
 **Cybersecurity student at UPES | Security-focused developer**
 
